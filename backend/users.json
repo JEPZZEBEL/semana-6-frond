@@ -1,0 +1,20 @@
+[
+  {
+    "user_id": "e89c0b87-7af0-4c3f-a7f7-e2f1acc294cf",
+    "email": "asdf32184@gmail.com",
+    "password_hash": "$2b$10$MQfpnxGfnkA69eEUeCAdo.gggnGjbjFm3CWzXx1kxzt0vdrHCQHq6",
+    "created_at": "2026-01-27T00:47:00.122Z"
+  },
+  {
+    "user_id": "63548171-0f7e-4124-b2ea-bedfd2e8f8bb",
+    "email": "seba_z@outlook.com",
+    "password_hash": "$2b$10$Qj6bELen2Qam8GdjY3J4puWfrC5akmt/b0ozfJHGcgQfcOvXTT3t6",
+    "created_at": "2026-01-27T00:56:06.642Z"
+  },
+  {
+    "user_id": "a6619340-acf8-4628-af57-ed443c53d7d1",
+    "email": "dubraska.martins@dimerc.cl",
+    "password_hash": "$2b$10$jGeLw1wdsndTZx4.mDOouuURLr36AUHY.1VgfMAZDBRq/Cc6ZHM5.",
+    "created_at": "2026-01-27T00:59:39.257Z"
+  }
+]
